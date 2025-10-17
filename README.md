@@ -18,17 +18,17 @@
 
 ## 🚀 Featured Projects  
 
-### 🔹 [MaPrésence](https://github.com/hamzasinko/mapresence-android)
+### 🔹 [MaPrésence](https://github.com/Naegi-UHA/Projet_S6_Studio404)
 **Android application for attendance tracking**  
 - Built using Java, Android SDK, Room, and SFTP for secure data storage.  
 - Includes attendance recording, real-time statistics, and eco-friendly architecture.  
 
-### 🔹 [eBanking](https://github.com/hamzasinko/ebanking-system)
+### 🔹 [eBanking](https://github.com/hamzasinko/ebanking-backend)
 **Web banking application with RESTful APIs**  
 - Developed with Spring Boot (Java 17), Angular, and MySQL.  
 - Includes OAuth2/JWT authentication and responsive frontend design.  
 
-### 🔹 [Jeu des Carrés](https://github.com/hamzasinko/jeu-des-carres)
+### 🔹 [Jeu des Carrés](https://github.com/hamzasinko/chompGame)
 **Strategic game inspired by Chomp, written in C with AI opponent**  
 - Features 3 modes: server, offline, and AI (Minimax + Alpha-Beta pruning).  
 - Built using GTK4 and multithreading for dynamic gameplay.  
